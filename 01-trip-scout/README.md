@@ -2,7 +2,7 @@
 
 A trip-planning agent built with LangSmith Managed Agents in Studio, without writing code. It uses web search to find what's on for your dates, a skill to write a one-page brief with source links, and memory to keep your travel preferences between chats.
 
-Blog post: TODO
+Blog post: [Building a LangSmith Managed Agent in Studio, without writing code](https://abhirockzz.github.io/blog/langsmith-managed-agent-in-studio/)
 
 ## What you'll need
 
