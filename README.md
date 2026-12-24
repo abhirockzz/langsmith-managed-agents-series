@@ -1,5 +1,7 @@
 # LangSmith Managed Agents examples
 
+![Managed Agents: what you write and what LangSmith runs](images/hero.png)
+
 Small, working agents built with [LangSmith Managed Agents](https://docs.langchain.com/langsmith/python/managed-agents-overview). Each folder has its own README with step-by-step instructions.
 
 | Folder | What it is |
