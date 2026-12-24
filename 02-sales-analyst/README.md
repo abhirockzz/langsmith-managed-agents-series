@@ -4,7 +4,7 @@ A sandbox gives a [LangSmith Managed Agent](https://docs.langchain.com/langsmith
 
 This example is a sales analyst you talk to in Slack. You drop a CSV of sales data into a DM, ask questions in plain English, and the agent answers by running pandas in its sandbox. It can also send charts back to the thread.
 
-Blog post: [Giving a LangSmith Managed Agent a sandbox for the code it writes](https://abhirockzz.github.io/blog/langsmith-managed-agent-sandbox/)
+Blog post: [Running agent-written code safely with LangSmith Managed Agents sandboxes](https://abhirockzz.github.io/blog/langsmith-managed-agent-sandbox/)
 
 ## What you'll need
 
