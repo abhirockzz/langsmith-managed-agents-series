@@ -5,3 +5,4 @@ Small, working agents built with [LangSmith Managed Agents](https://docs.langcha
 | Folder | What it is |
 |---|---|
 | [01-trip-scout](01-trip-scout/) | A trip-planning agent built in Studio, without writing code. It uses web search, a skill and memory. |
+| [02-sales-analyst](02-sales-analyst/) | A sales analyst on Slack that answers questions about your CSV by running pandas in a sandbox. |

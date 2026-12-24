@@ -1,0 +1,11 @@
+[project]
+name = "sales-analyst"
+version = "0.0.0"
+description = "A sales analyst agent on Slack that answers questions about your CSV files by running code in a LangSmith Managed Agents sandbox."
+requires-python = ">=3.11"
+dependencies = [
+    "managed-deepagents==0.11.7"
+]
+
+[tool.mda]
+python-version = "3.14"
