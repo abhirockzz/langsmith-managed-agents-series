@@ -58,7 +58,7 @@ Your Agent Server keeps running between conversations, and by default it scales 
 2. Click the settings icon next to **Production**.
 3. Under **Scaling**, set **Scale down after** to **1 hour**, then click **Save and redeploy**.
 
-**You should see:** a "Agent Server settings saved" message.
+**You should see:** an "Agent Server settings saved" message.
 
 ## Try your agent
 
